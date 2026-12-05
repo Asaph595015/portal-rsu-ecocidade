@@ -14,7 +14,7 @@
 <body>
 <header class="topbar">
   <div class="container nav-wrap">
-    <a class="brand" href="#inicio" aria-label="Ápice Serviços Ambientais — início"><img class="brand-logo" src="img/logo-apice.png" alt="Ápice Serviços Ambientais"></a>
+    <a class="brand brand-full" href="#inicio" aria-label="EcoCidade - início"><img class="brand-logo-full" src="img/logo-ecocidade-topo.png" alt="EcoCidade - Gestão inteligente de resíduos"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
     <nav id="mainNav">
       <a href="#inicio" class="active">Início</a><a href="#coleta">Coleta e pontos</a><a href="#descarte">Guia de descarte</a><a href="#compliance">Compliance</a><a href="#empresas">Empresas</a>
@@ -71,7 +71,11 @@
 <section class="section compliance-section" id="compliance">
  <div class="container">
   <div class="section-heading"><div><span class="eyebrow">ÉTICA E INTEGRIDADE</span><h2>Compliance: compromisso com a <em>integridade.</em></h2><p>Atuamos com ética, transparência e responsabilidade, em conformidade com a legislação e as boas práticas de governança.</p></div></div>
-  <div class="compliance-intro">
+   <div class="article-cta">
+   <img class="article-cta-logo" src="img/logo-apice-compliance.png" alt="Logo Ápice Serviços Ambientais - Compliance e Integridade">
+   <div class="article-cta-text"><span class="eyebrow">ARTIGO</span><h3>O que é compliance e por que ele importa?</h3><p>Leia o artigo completo e entenda, de forma simples, como funciona o nosso Programa de Compliance e Integridade.</p><a class="btn btn-dark" href="compliance.html">Ler o artigo sobre compliance <span>→</span></a></div>
+  </div>
+ <div class="compliance-intro">
    <div class="compliance-text"><h3>Nosso compromisso</h3><p>A Ápice Serviços Ambientais estabelece seu Programa de Compliance e Integridade para consolidar uma cultura baseada na ética, na transparência, na responsabilidade socioambiental e na estrita observância da legislação vigente.</p><p>O Programa previne riscos de corrupção, fraude, conflitos de interesse, lavagem de dinheiro, práticas anticoncorrenciais, assédio e discriminação, e se aplica a sócios, administradores, colaboradores, fornecedores, subcontratados e parceiros.</p><p>Para nós, a integridade é um dos valores corporativos mais importantes: ela orienta como atuamos em todas as áreas da empresa.</p></div>
    <div class="compliance-aims"><h3>Objetivos do Programa</h3><ul><li><strong>Prevenir</strong> governança, políticas, treinamento e due diligence de terceiros</li><li><strong>Detectar</strong> avaliação de riscos, auditoria e monitoramento</li><li><strong>Responder</strong> canais de consulta e denúncia, investigações e ações corretivas</li><li><strong>Avaliar</strong> a efetividade do Programa de forma contínua</li></ul></div>
   </div>
@@ -113,4 +117,15 @@
 <div class="modal" id="serviceModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Fechar">×</button><span class="eyebrow">ÁREA DO CIDADÃO</span><h2 id="modalTitle">Solicitação</h2><p id="modalDescription">Preencha os dados para registrar sua solicitação.</p><form id="serviceForm"><div id="dynamicFields"></div><button class="btn btn-dark modal-submit" type="submit">Enviar solicitação →</button><small class="form-disclaimer">Demonstração: os dados não são enviados nem armazenados. É necessária integração com servidor para atendimento real.</small></form></div></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="js/app.js"></script>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=document.querySelectorAll('.guide-card,.service-card,.section-heading,.article-cta,.pillar-card,.compliance-box,.compliance-aims,.business-features>div');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(el){el.classList.add('reveal');io.observe(el)});
+  var g=document.getElementById('guideGrid');
+  if(g)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.classList.contains('guide-card')){n.classList.add('reveal','in')}})})}).observe(g,{childList:true});
+})();
+</script>
+
 </body></html>

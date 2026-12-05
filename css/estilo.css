@@ -92,3 +92,65 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .compliance-note{font-size:10px;color:#87938b;text-align:center;margin-top:26px}
 @media(max-width:900px){.pillar-card{max-width:calc(50% - 7px)}.compliance-bottom{flex-wrap:wrap}.compliance-box{flex-basis:45%}}
 @media(max-width:680px){.compliance-intro,.compliance-bottom{flex-direction:column}.pillar-card{max-width:none;flex-basis:100%}.compliance-box{flex-basis:auto}}
+
+/* ===== Logo do topo (EcoCidade) ===== */
+.brand-full{gap:0}.brand-logo-full{height:54px;width:auto;display:block;flex:none}
+@media(max-width:760px){.brand-logo-full{height:40px}}
+
+/* ===== Camada moderna: degradês, cantos suaves, profundidade e movimento (cores originais) ===== */
+:root{--grad-green:linear-gradient(135deg,#174D3B,#287653);--grad-lime:linear-gradient(135deg,#C9E5A5,#9CCB68);--shadow-soft:0 10px 30px rgba(23,77,59,.08);--shadow-lift:0 18px 44px rgba(23,77,59,.16)}
+::selection{background:#B8D98A;color:#174D3B}
+.topbar{background:rgba(250,252,248,.82);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(23,77,59,.07)}
+nav{gap:4px}nav a{padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}nav a:hover{background:#e9f2e5}nav a.active{background:#e3efdd;color:#174D3B}
+.header-actions .btn{white-space:nowrap}
+.btn{border-radius:12px}.btn-lime{background:var(--grad-lime);box-shadow:0 8px 20px rgba(156,203,104,.35)}.btn-dark{box-shadow:0 10px 24px rgba(23,77,59,.22)}.btn:hover{box-shadow:0 14px 30px rgba(23,77,59,.22)}
+.btn-outline{border-color:#d3e0d3}.btn-outline:hover{background:#f1f7ee;border-color:#b8d3b8}
+.hero{background-image:radial-gradient(circle at 82% 18%,rgba(184,217,138,.22),transparent 42%),linear-gradient(100deg,rgba(10,44,32,.95),rgba(23,77,59,.8) 55%,rgba(40,118,83,.28)),url("https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=2000&q=85")}
+.hero h1 em{background:linear-gradient(90deg,#C9E5A5,#8fd0a4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-search{background:rgba(255,255,255,.96);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.hero-search button,.guide-search button{background:var(--grad-lime);border-radius:11px}
+.hero-stamp{background:rgba(255,255,255,.06);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.3)}
+.eyebrow:not(.light):before{content:"";display:inline-block;width:22px;height:3px;border-radius:3px;background:var(--grad-green);vertical-align:middle;margin-right:9px}
+.eyebrow.light:before{content:"";display:inline-block;width:22px;height:3px;border-radius:3px;background:var(--grad-lime);vertical-align:middle;margin-right:9px}
+.eyebrow span{display:none}
+.section-heading h2 em{background:linear-gradient(90deg,#287653,#57A27A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.business-flex h2 em{background:var(--grad-lime);-webkit-background-clip:text;background-clip:text;color:transparent}
+.map-panel,.point-sidebar{border-radius:18px;box-shadow:var(--shadow-soft);border-color:#e3ebe0;background:#fff}
+.point-item{transition:background .2s}.point-item:hover{background:#f5f9f2}.pin{background:linear-gradient(135deg,#e6f3e3,#cfe6cc)}
+.guide-section{background:linear-gradient(180deg,#F6F9F2,#EAF1E4)}
+.guide-search{border-radius:16px;box-shadow:var(--shadow-soft);border-color:#e0e9dc}
+.category{border-radius:999px;padding:10px 18px;transition:.2s}.category:hover{border-color:#9fc4a9;transform:translateY(-1px)}.category.active{background:var(--grad-green);box-shadow:0 8px 18px rgba(23,77,59,.22)}
+.guide-card{border-radius:16px;border-color:#e3ebe0;box-shadow:0 4px 14px rgba(23,77,59,.05);transition:transform .25s,box-shadow .25s}.guide-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift)}
+.guide-card .g-icon{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#e8f4e9,#d2e9d3);display:grid;place-items:center;font-size:22px}
+/* compliance: fundo suavizado + degradês nos cartões da seção */
+.compliance-section{background:radial-gradient(circle at 90% 6%,rgba(87,162,122,.18),transparent 40%),linear-gradient(180deg,#E4EEDD,#D3E4CB);border-top:1px solid #cddcc6;border-bottom:1px solid #cddcc6}
+.compliance-aims{background:linear-gradient(145deg,#123e30,#174D3B 55%,#287653);border-radius:18px;box-shadow:var(--shadow-lift)}
+.compliance-text p{color:#51645a}
+.pillar-card,.compliance-box{border-radius:16px;border-color:#dbe7d4;box-shadow:var(--shadow-soft);transition:transform .25s,box-shadow .25s}.pillar-card:hover,.compliance-box:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.pillar-num{background:var(--grad-green);color:#fff}
+.compliance-box.canal{background:linear-gradient(160deg,#f5f9ee,#e6f0da)}
+.compliance-box li,.compliance-box p,.pillar-card p{color:#51645a}
+/* faixa do botão do artigo */
+.article-cta{display:flex;align-items:center;gap:40px;background:#fff;border:1px solid #dbe7d4;border-radius:22px;padding:26px 32px;margin-bottom:34px;box-shadow:var(--shadow-lift);position:relative;overflow:hidden}
+.article-cta:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--grad-green)}
+.article-cta-logo{flex:none;width:230px;height:auto;border-radius:16px;box-shadow:var(--shadow-soft)}
+.article-cta-text{flex:1;min-width:0}.article-cta-text h3{font-size:26px;line-height:1.2;color:var(--deep);margin:2px 0 10px}
+.article-cta-text p{font-size:13px;color:#51645a;max-width:520px;margin-bottom:20px}.article-cta-text .btn{padding:16px 24px;font-size:13px}
+@media(max-width:680px){.article-cta{flex-direction:column;align-items:flex-start;gap:20px;padding:24px 20px 24px 26px}.article-cta-logo{width:100%;max-width:260px}.article-cta-text h3{font-size:22px}}
+/* cidadão */
+.citizen-section{background:linear-gradient(180deg,#fff,#F3F7EF)}
+.service-card{border-radius:18px;border-color:#e3ebe0;box-shadow:var(--shadow-soft);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;background:#fff}
+.service-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad-green);opacity:.85}.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift)}
+.service-icon{background:linear-gradient(135deg,#e8f4e9,#cfe7d1);border-radius:14px}.alert-icon{background:linear-gradient(135deg,#fff2e6,#fbdcbf)}
+.eco-card{background:linear-gradient(160deg,#f5f9ee,#e6f0da)}.eco-card:before{background:var(--grad-lime)}
+.text-btn{transition:letter-spacing .2s}.text-btn:hover{letter-spacing:.02em}
+/* empresas, rodapé, modal */
+.business-section{background:radial-gradient(circle at 8% 100%,rgba(184,217,138,.16),transparent 42%),linear-gradient(135deg,#123e30,#174D3B 60%,#22684c)}
+.business-features>div{transition:padding-left .25s}.business-features>div:hover{padding-left:8px}
+.footer{background:linear-gradient(180deg,#0f3126,#0a231b)}
+.modal-box{border-radius:20px}.modal-backdrop{backdrop-filter:blur(4px)}.field input,.field textarea,.field select{border-radius:10px}
+/* entrada suave ao rolar */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:1100px){nav a{padding:8px 9px;font-size:12px}}
+@media(max-width:680px){nav{gap:17px}nav a{padding:0;background:none!important}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
